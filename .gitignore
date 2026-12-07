@@ -1,0 +1,20 @@
+# Experimental run artifacts
+runs/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Local configuration and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
