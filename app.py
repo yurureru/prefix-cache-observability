@@ -30,7 +30,7 @@ import pandas as pd
 import requests
 import streamlit as st
 
-APP_VERSION = "0.4.0"
+APP_VERSION = "0.4.1"
 
 RUNS = Path("runs")
 RUNS.mkdir(exist_ok=True)
